@@ -1,0 +1,14 @@
+C:\Users\hello\Desktop\SOLIDSample\SOLIDApp\bin\Debug\net9.0\SOLIDApp.exe
+C:\Users\hello\Desktop\SOLIDSample\SOLIDApp\bin\Debug\net9.0\SOLIDApp.deps.json
+C:\Users\hello\Desktop\SOLIDSample\SOLIDApp\bin\Debug\net9.0\SOLIDApp.runtimeconfig.json
+C:\Users\hello\Desktop\SOLIDSample\SOLIDApp\bin\Debug\net9.0\SOLIDApp.dll
+C:\Users\hello\Desktop\SOLIDSample\SOLIDApp\bin\Debug\net9.0\SOLIDApp.pdb
+C:\Users\hello\Desktop\SOLIDSample\SOLIDApp\obj\Debug\net9.0\SOLIDApp.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\hello\Desktop\SOLIDSample\SOLIDApp\obj\Debug\net9.0\SOLIDApp.AssemblyInfoInputs.cache
+C:\Users\hello\Desktop\SOLIDSample\SOLIDApp\obj\Debug\net9.0\SOLIDApp.AssemblyInfo.cs
+C:\Users\hello\Desktop\SOLIDSample\SOLIDApp\obj\Debug\net9.0\SOLIDApp.csproj.CoreCompileInputs.cache
+C:\Users\hello\Desktop\SOLIDSample\SOLIDApp\obj\Debug\net9.0\SOLIDApp.dll
+C:\Users\hello\Desktop\SOLIDSample\SOLIDApp\obj\Debug\net9.0\refint\SOLIDApp.dll
+C:\Users\hello\Desktop\SOLIDSample\SOLIDApp\obj\Debug\net9.0\SOLIDApp.pdb
+C:\Users\hello\Desktop\SOLIDSample\SOLIDApp\obj\Debug\net9.0\SOLIDApp.genruntimeconfig.cache
+C:\Users\hello\Desktop\SOLIDSample\SOLIDApp\obj\Debug\net9.0\ref\SOLIDApp.dll
